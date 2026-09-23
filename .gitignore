@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+
+# Generated output, reports, and data artifacts
+*.log
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.pkl
+*.sqlite
+*.db
+alerts/*.json
+reports/*.csv
+reports/*.json
+.ipynb_checkpoints/
